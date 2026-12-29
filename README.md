@@ -34,6 +34,7 @@ The calculator supports four arithmetic operations:
 This section describes the hardware architecture,
 including the microcontroller, input interface,
 and display interface.
+<img width="1330" height="700" alt="image" src="https://github.com/user-attachments/assets/8f516570-0701-4187-ba90-b4cb54e3d57f" />
 
 ## 5. Software Design
 
