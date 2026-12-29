@@ -52,8 +52,7 @@ The software architecture includes:
 
 ## 6. Implementation
 
-This section explains the implementation details
-and software design considerations.
+- Prevents multiple key inputs by disabling KINT on the first edge and re-enabling it after key release
 
 ## 7. Testing and Results
 
