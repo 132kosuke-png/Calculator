@@ -1,4 +1,4 @@
-# RA2E1-Based Calculator
+# Microcontroller-Based Calculator
 
 ## 1. Introduction
 
