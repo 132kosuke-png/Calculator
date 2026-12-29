@@ -14,7 +14,7 @@ software architecture without an RTOS.
 
 ## 2. Development Environment
 
-- MCU: Renesas RA2E1 128KB flash, 16KB SRAM (4KB flash and 1.2KB SRAM used)
+- MCU: Renesas RA2E1 128KB flash, 16KB SRAM (4.3KB flash and 1.2KB SRAM used)
 - IDE: e² studio
 - Software Framework: FSP
 - Programming Language: C
