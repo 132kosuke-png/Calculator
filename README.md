@@ -41,6 +41,10 @@ The software architecture includes:
 - Arithmetic calculation
 - Display control
 
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/7e4fb40a-619b-47c2-af33-88c2ead65f78" />
+
+
+
 ## 6. Implementation
 
 This section explains the implementation details
